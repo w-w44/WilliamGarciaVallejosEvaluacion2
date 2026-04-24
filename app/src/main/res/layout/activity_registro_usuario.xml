@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@drawable/inicio_salar"
+    android:gravity="center"
+    tools:context=".MainActivity">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/registro_de_usuarios"
+        android:textColor="@color/black"
+        android:textSize="35dp"
+        android:textStyle="bold"
+        android:layout_marginTop="40dp" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/ven_y_nete_a_nuestra_comunidad"
+        android:textSize="12sp"
+        android:layout_marginBottom="30dp" />
+
+
+    <EditText
+        android:layout_width="350dp"
+        android:layout_height="wrap_content"
+        android:hint="@string/nombre_completo"
+        android:background="@drawable/input_redondeado"
+        android:layout_marginBottom="10dp"
+        android:padding="12dp" />
+
+    <EditText
+        android:layout_width="350dp"
+        android:layout_height="wrap_content"
+        android:hint="@string/correo_electr_nico"
+        android:background="@drawable/input_redondeado"
+        android:layout_marginBottom="10dp"
+        android:padding="12dp" />
+
+    <EditText
+        android:layout_width="350dp"
+        android:layout_height="wrap_content"
+        android:hint="@string/contrase_a"
+        android:background="@drawable/input_redondeado"
+        android:layout_marginBottom="10dp"
+        android:padding="12dp" />
+
+    <EditText
+        android:layout_width="350dp"
+        android:layout_height="wrap_content"
+        android:hint="@string/confirma_tu_contrase_a"
+        android:background="@drawable/input_redondeado"
+        android:layout_marginBottom="10dp"
+        android:padding="12dp" />
+
+    <Button
+        android:layout_width="350dp"
+        android:layout_height="wrap_content"
+        android:textColor="@color/black"
+        android:text="@string/registrar"
+        android:textSize="23sp"
+        android:background="@drawable/boton_redondeado"
+        android:layout_marginTop="20dp" />
+
+    <EditText
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/ya_tienes_contrase_a"
+        android:textSize="12sp"
+        android:layout_marginTop="20dp" />
+
+</LinearLayout>

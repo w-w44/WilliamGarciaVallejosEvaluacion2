@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">WilliamGarciaVallejosEvaluacion2</string>
+    <string name="inicio_de_sesi_n">Inicio de Sesión</string>
+    <string name="ingresar">INGRESAR</string>
+    <string name="contrase_a">Contraseña</string>
+    <string name="nombre_de_usuario">Nombre de Usuario</string>
+    <string name="olvido_su_contrse_a">¿Olvido su contrseña?</string>
+    <string name="ya_tienes_contrase_a">¿ya tienes contraseña?</string>
+    <string name="registrar">REGISTRAR</string>
+    <string name="confirma_tu_contrase_a">Confirma tu Contraseña</string>
+    <string name="correo_electr_nico">Correo Electrónico</string>
+    <string name="nombre_completo">Nombre Completo</string>
+    <string name="ven_y_nete_a_nuestra_comunidad">¡Ven y únete a nuestra comunidad!</string>
+    <string name="registro_de_usuarios">Registro de Usuarios</string>
+</resources>
